@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- ====================================== -->
+    <!-- ANSHUMAN X LOCAL MANIFEST              -->
+    <!-- Device: CMF Phone 1                    -->
+    <!-- Codename: Tetris                       -->
+    <!-- Maintainer: Anshuman X                 -->
+    <!-- ====================================== -->
+
+    <remote
+        name="github"
+        fetch="https://github.com/" />
+
+    <!-- DEVICE TREE -->
+    <project
+        name="anshumanahirwar/android_device_nothing_Tetris"
+        path="device/nothing/Tetris"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- KERNEL -->
+    <project
+        name="anshumanahirwar/android_device_nothing_Tetris-kernel"
+        path="device/nothing/Tetris-kernel"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- MEDIATEK HARDWARE -->
+    <project
+        name="anshumanahirwar/android_hardware_mediatek"
+        path="hardware/mediatek"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- DOLBY -->
+    <project
+        name="anshumanahirwar/hardware_dolby"
+        path="hardware/dolby"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- VENDOR -->
+    <project
+        name="anshumanahirwar/proprietary_vendor_nothing_Tetris"
+        path="vendor/nothing/Tetris"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- BCR -->
+    <project
+        name="Lunaris-AOSP/vendor_bcr"
+        path="vendor/bcr"
+        remote="github"
+        revision="main" />
+
+    <!-- MEDIATEK SEPOLICY -->
+    <project
+        name="anshumanahirwar/android_device_mediatek_sepolicy_vndr"
+        path="device/mediatek/sepolicy_vndr"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- ANSHUMAN X SIGNING KEYS -->
+    <project
+        name="anshumanahirwar/vendor_lineage-priv_keys"
+        path="vendor/lineage-priv/keys"
+        remote="github"
+        revision="main" />
+
+</manifest>
