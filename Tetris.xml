@@ -49,10 +49,10 @@
 
     <!-- BCR -->
     <project
-        name="Lunaris-AOSP/vendor_bcr"
+        name="anshumanahirwar/vendor_bcr"
         path="vendor/bcr"
         remote="github"
-        revision="main" />
+        revision="lineage-24.0" />
 
     <!-- MEDIATEK SEPOLICY -->
     <project
