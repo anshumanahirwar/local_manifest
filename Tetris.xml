@@ -19,12 +19,42 @@
         remote="github"
         revision="lineage-24.0" />
 
-    <!-- KERNEL -->
+    <!-- INLINE KERNEL: LINUX 6.1 -->
+    <include name="manifests/snippets/kernel-6.1.xml" />
+
+    <remove-project name="kernel/common" />
+
     <project
-        name="anshumanahirwar/android_device_nothing_Tetris-kernel"
-        path="device/nothing/Tetris-kernel"
-        remote="github"
-        revision="lineage-24.0" />
+        name="kernel/common"
+        path="kernel/platform/kernel-6.1/common"
+        revision="android14-6.1-2026-09"
+        remote="aosp"
+        clone-depth="1" />
+
+    <remote
+        name="tetris-kernel-github"
+        fetch="https://github.com/" />
+
+    <!-- NOTHING MT6878 KERNEL SOURCE -->
+    <project
+        name="anshumanahirwar/android_kernel_6.1_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
+        revision="lineage-24.0"
+        remote="tetris-kernel-github" />
+
+    <!-- MT6878 DEVICE MODULES -->
+    <project
+        name="anshumanahirwar/android_kernel_device_modules_6.1_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
+        revision="lineage-24.0"
+        remote="tetris-kernel-github" />
+
+    <!-- MT6878 KERNEL MODULES -->
+    <project
+        name="anshumanahirwar/android_kernel_modules_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
+        revision="lineage-24.0"
+        remote="tetris-kernel-github" />
 
     <!-- MEDIATEK HARDWARE -->
     <project
@@ -66,6 +96,7 @@
         name="anshumanahirwar/vendor_lineage-priv_keys"
         path="vendor/lineage-priv/keys"
         remote="github"
-        revision="main" />
+        revision="lineage-24.0" />
 
 </manifest>
+
