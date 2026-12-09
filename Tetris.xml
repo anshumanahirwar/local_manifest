@@ -96,7 +96,7 @@
         name="anshumanahirwar/vendor_lineage-priv_keys"
         path="vendor/lineage-priv/keys"
         remote="github"
-        revision="lineage-24.0" />
+        revision="main" />
 
 </manifest>
 
