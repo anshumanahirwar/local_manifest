@@ -62,7 +62,7 @@
 <project path="kernel/platform/kernel-6.1/external/python/absl-py" name="platform/external/python/absl-py" revision="main-kernel-build-2023" remote="aosp" groups="kernel-platform,kernel-platform-61" />
 
 
-    <remove-project name="kernel/common" />
+    
 
     <project
         name="kernel/common"
