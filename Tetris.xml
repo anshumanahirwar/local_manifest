@@ -97,6 +97,14 @@
         path="vendor/lineage-priv/keys"
         remote="github"
         revision="main" />
+    
+    <!-- ViPER4AndroidFX -->
+    <project
+        name="anshumanahirwar/packages_apps_ViPER4AndroidFX"
+        path="packages/apps/ViPER4AndroidFX"
+        remote="github"
+        revision="lineage-24.0" />
+    
 
 </manifest>
 
